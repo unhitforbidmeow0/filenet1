@@ -1,0 +1,7 @@
+Navigation:
+  Routes:
+    - Name: "PlexOne"
+      Path: "/plexone"
+      Type: "server"
+      Component: "PlexOne"
+      AdminOnly: "false"

@@ -1,0 +1,18 @@
+{
+  "id": "nqotdfqqyc",
+  "accessMode": "external",
+  "envVars": {
+    "ZITE_COARENA_API_KEY": {
+      "description": "API key for the Coarena OpenAI-compatible endpoint used by PlexOne chat"
+    },
+    "ZITE_DISCORD_CLIENT_ID": {
+      "description": "Discord OAuth2 application Client ID"
+    },
+    "ZITE_DISCORD_CLIENT_SECRET": {
+      "description": "Discord OAuth2 application Client Secret"
+    },
+    "ZITE_PANEL_SECRET": {
+      "description": "Shared secret between the PlexOne Blueprint extension and the PlexOne backend"
+    }
+  }
+}

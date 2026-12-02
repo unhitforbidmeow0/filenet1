@@ -1,0 +1,366 @@
+{
+  "tables": [
+    {
+      "id": "tmVQQ93fVVM",
+      "sdkName": "creditAccounts",
+      "name": "Credit Accounts",
+      "primaryFieldId": "fivkBhmHV45",
+      "fields": [
+        {
+          "id": "fivkBhmHV45",
+          "sdkName": "email",
+          "definition": {
+            "name": "Email",
+            "type": "email",
+            "template": {}
+          }
+        },
+        {
+          "id": "f3LqECy7Hfz",
+          "sdkName": "user",
+          "definition": {
+            "name": "User",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": true
+            }
+          }
+        },
+        {
+          "id": "f8v8rMcnFsw",
+          "sdkName": "windowStart",
+          "definition": {
+            "name": "Window Start",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "fsvrrVBymcR",
+          "sdkName": "usedInWindow",
+          "definition": {
+            "name": "Used In Window",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 2
+            }
+          }
+        },
+        {
+          "id": "fc6s4RW8Zrj",
+          "sdkName": "bonusCredits",
+          "definition": {
+            "name": "Bonus Credits",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 2
+            }
+          }
+        },
+        {
+          "id": "fwGKKqNyKUW",
+          "sdkName": "discordId",
+          "definition": {
+            "name": "Discord Id",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fmvame5wh3j",
+          "sdkName": "discordUsername",
+          "definition": {
+            "name": "Discord Username",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f4ZxiYpQM44",
+          "sdkName": "discordBonusClaimed",
+          "definition": {
+            "name": "Discord Bonus Claimed",
+            "type": "checkbox",
+            "template": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "twpTfhDd5d3",
+      "sdkName": "usageLog",
+      "name": "Usage Log",
+      "primaryFieldId": "fpiiMRLWJve",
+      "fields": [
+        {
+          "id": "fpiiMRLWJve",
+          "sdkName": "summary",
+          "definition": {
+            "name": "Summary",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f97AHGRrr7D",
+          "sdkName": "user",
+          "definition": {
+            "name": "User",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": false
+            }
+          }
+        },
+        {
+          "id": "fnwTjs9JZax",
+          "sdkName": "effort",
+          "definition": {
+            "name": "Effort",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "bsdY",
+                  "label": "low",
+                  "color": "purple"
+                },
+                {
+                  "value": "hUZh",
+                  "label": "standard",
+                  "color": "orange"
+                },
+                {
+                  "value": "aSd4",
+                  "label": "high",
+                  "color": "blue"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fpbnGki6y53",
+          "sdkName": "inputTokens",
+          "definition": {
+            "name": "Input Tokens",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "f3DKywnWWt5",
+          "sdkName": "outputTokens",
+          "definition": {
+            "name": "Output Tokens",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "frW49nSwf4o",
+          "sdkName": "reasoningTokens",
+          "definition": {
+            "name": "Reasoning Tokens",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fuWEmMdMZ7P",
+          "sdkName": "creditsCharged",
+          "definition": {
+            "name": "Credits Charged",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 2
+            }
+          }
+        },
+        {
+          "id": "ftG4TFxrzzP",
+          "sdkName": "estimated",
+          "definition": {
+            "name": "Estimated",
+            "type": "checkbox",
+            "template": {}
+          }
+        },
+        {
+          "id": "faCkgYWZzE5",
+          "sdkName": "status",
+          "definition": {
+            "name": "Status",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "2dTX",
+                  "label": "completed",
+                  "color": "purple"
+                },
+                {
+                  "value": "9LnM",
+                  "label": "stopped",
+                  "color": "orange"
+                },
+                {
+                  "value": "b7GH",
+                  "label": "failed",
+                  "color": "blue"
+                },
+                {
+                  "value": "b8YF",
+                  "label": "knowledge base",
+                  "color": "gray"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "ffSsJ5mFqoX",
+          "sdkName": "created",
+          "definition": {
+            "name": "Created",
+            "type": "created_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "f1RfmAmE5QP",
+          "sdkName": "serverId",
+          "definition": {
+            "name": "Server Id",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fcuLrrfythn",
+          "sdkName": "toolCalls",
+          "definition": {
+            "name": "Tool Calls",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tgZ3z6HWCVT",
+      "sdkName": "chats",
+      "name": "Chats",
+      "primaryFieldId": "fpxxoxrY5Vc",
+      "fields": [
+        {
+          "id": "fpxxoxrY5Vc",
+          "sdkName": "title",
+          "definition": {
+            "name": "Title",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fnmJFya5cJr",
+          "sdkName": "user",
+          "definition": {
+            "name": "User",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": true
+            }
+          }
+        },
+        {
+          "id": "f77hvQYVBRu",
+          "sdkName": "messages",
+          "definition": {
+            "name": "Messages",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fnabgG2c88P",
+          "sdkName": "created",
+          "definition": {
+            "name": "Created",
+            "type": "created_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "f8K8UAr41cK",
+          "sdkName": "updated",
+          "definition": {
+            "name": "Updated",
+            "type": "updated_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tmPWGgM5QbG",
+      "sdkName": "admins",
+      "name": "Admins",
+      "primaryFieldId": "fobaLVHwEbj",
+      "fields": [
+        {
+          "id": "fobaLVHwEbj",
+          "sdkName": "email",
+          "definition": {
+            "name": "Email",
+            "type": "email",
+            "template": {}
+          }
+        }
+      ]
+    }
+  ]
+}
